@@ -7,11 +7,8 @@
   </a>
 </div>
 
-## Currently studying for the Google Cloud Associate Cloud Engineer exam.
-
 ### 🚀 Technical Interests
-☁️ Google Cloud / Terraform / AWS
-🧱 Databricks
+☁️ Google Cloud / Terraform / AWS / Azure / Ruby / FinOps / 
 
 ### 🏆 Certifications
 <div align="left">
