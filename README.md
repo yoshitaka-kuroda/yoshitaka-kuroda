@@ -35,8 +35,7 @@
 Here are some books I've read. (I keep a record of books I've read for continuous self-learning.)
 
 **Completed**
-- [読んだ本のタイトル1](https://好きなURL)
-- [読んだ本のタイトル2](https://好きなURL)
+- [今すぐ使えるかんたん Google Workspace & Gemini 完全ガイドブック 困った解決＆便利技](https://www.amazon.co.jp/dp/4297150441)
 
 **In Progress**
-- [今読んでいる本のタイトル](https://好きなURL)
+- [クラウドFinOps 第2版](https://www.oreilly.co.jp/books/9784814401086/)
