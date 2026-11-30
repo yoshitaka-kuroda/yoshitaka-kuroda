@@ -9,7 +9,7 @@
 
 ### 🚀 Tech Stack & Interests
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=gcp,terraform,aws,azure,ruby" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=gcp,terraform,aws,azure,linux,ruby" alt="Tech Stack" />
 </p>
 <p align="left">
   <img src="https://img.shields.io/badge/-FinOps-00C7B7?style=for-the-badge&logo=google-analytics&logoColor=white" alt="FinOps" />
@@ -33,6 +33,7 @@
     <img src="https://images.credly.com/size/680x680/images/4d08274f-64c1-495e-986b-3143f51b1371/image.png" width="90" style="margin: 5px;">
     <img src="https://images.credly.com/size/680x680/images/e92b66a6-d4b5-4e86-92f9-a80846fb81e2/image.png" width="90" style="margin: 5px;">
     <img src="https://images.credly.com/size/680x680/images/834f2c8d-2d2c-4ce7-9580-02a351c31626/image.png" width="90" style="margin: 5px;">
+    <img src="https://images.credly.com/size/680x680/images/b4b619a6-b333-42a2-8d11-8602c231606c/blob" width="90" style="margin: 5px;">
   </a>
 </div>
 
