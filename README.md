@@ -7,8 +7,13 @@
   </a>
 </div>
 
-### 🚀 Technical Interests
-☁️ Google Cloud / Terraform / AWS / Azure / Ruby / FinOps
+### 🚀 Tech Stack & Interests
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=gcp,terraform,aws,azure,ruby" alt="Tech Stack" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/-FinOps-00C7B7?style=for-the-badge&logo=google-analytics&logoColor=white" alt="FinOps" />
+</p>
 
 ### 🏆 Certifications
 <div align="left">
@@ -31,6 +36,12 @@
   </a>
 </div>
 
+### 📊 GitHub Stats
+<div align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=yoshitaka-kuroda&show_icons=true&theme=tokyonight" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoshitaka-kuroda&layout=compact&theme=tokyonight" height="165" alt="Top Languages" />
+</div>
+
 ### 📚 Book Records
 Here are some books I've read. (I keep a record of books I've read for continuous self-learning.)
 
@@ -39,3 +50,10 @@ Here are some books I've read. (I keep a record of books I've read for continuou
 
 **In Progress**
 - [クラウドFinOps 第2版](https://www.oreilly.co.jp/books/9784814401086/)
+
+### 🐍 Contributions
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yoshitaka-kuroda/yoshitaka-kuroda/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yoshitaka-kuroda/yoshitaka-kuroda/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/yoshitaka-kuroda/yoshitaka-kuroda/output/github-contribution-grid-snake.svg">
+</picture>
