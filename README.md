@@ -1,4 +1,4 @@
-## Hi there, I'm Yoshitaka Kuroda 👋　Do you have any recommendations?.
+## Hi there, I'm Yoshitaka Kuroda 👋 Do you have any recommendations?
 
 ## Earned Google Cloud Digital Leader certification on May 23, 2026.
 <div align="left">
@@ -8,7 +8,7 @@
 </div>
 
 ### 🚀 Technical Interests
-☁️ Google Cloud / Terraform / AWS / Azure / Ruby / FinOps / 
+☁️ Google Cloud / Terraform / AWS / Azure / Ruby / FinOps
 
 ### 🏆 Certifications
 <div align="left">
@@ -30,3 +30,13 @@
     <img src="https://images.credly.com/size/680x680/images/834f2c8d-2d2c-4ce7-9580-02a351c31626/image.png" width="90" style="margin: 5px;">
   </a>
 </div>
+
+### 📚 Book Records
+Here are some books I've read. (I keep a record of books I've read for continuous self-learning.)
+
+**Completed**
+- [読んだ本のタイトル1](https://好きなURL)
+- [読んだ本のタイトル2](https://好きなURL)
+
+**In Progress**
+- [今読んでいる本のタイトル](https://好きなURL)
